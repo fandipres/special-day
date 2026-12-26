@@ -1,8 +1,8 @@
-﻿# 🎉 Special Day Countdown
+# Special Day
 
 Special Day is a simple web application that helps you count down the days to special moments, such as birthdays, weddings, or other important celebrations. It's built to make it easy for anyone to look forward to meaningful moments without manually counting the days.
 
-## ✨ Key Features
+## Features
 
 * **3D Flip Card Animation:** Smooth and realistic mechanical flip card effects for the countdown timer.
 * **Shareable Link & Personal Message:** Create a countdown with a custom title, sender, receiver, and a heartfelt message. Generate a unique link to share with loved ones.
@@ -12,7 +12,7 @@ Special Day is a simple web application that helps you count down the days to sp
 * **Celebration Confetti:** Triggers a joyful confetti animation when the countdown reaches zero.
 * **Responsive & Adaptive:** Fully responsive design that looks perfect on both desktop monitors and mobile screens.
 
-## 💻 Application Preview
+## Preview
 
 ![Home Page](./previews/home-page.png)
 *Home page.*
@@ -23,9 +23,7 @@ Special Day is a simple web application that helps you count down the days to sp
 ![Full Screen Page](./previews/full-screen-page.png)
 *Full screen page.*
 
-## 🛠️ Tech Stack
-
-The main technologies used in this project include:
+## Tech Stack
 
 * **Frontend:**
     * HTML5
@@ -35,7 +33,7 @@ The main technologies used in this project include:
 
 *This is a client-side only application and does not require a backend or database.*
 
-## ⚙️ Installation & Setup
+## Getting Started
 
 Follow these steps to get the project running on your local machine:
 
@@ -58,11 +56,13 @@ Follow these steps to get the project running on your local machine:
 
 3.  The application should now be running in your browser.
 
-## 🔗 Links
+## Links
 
-* **Live Demo:** [fandipres.github.io/special-day](https://fandipres.github.io/special-day)
+* **Website:** [fandipres.github.io/special-day](https://fandipres.github.io/special-day)
 * **Repository:** [github.com/fandipres/special-day](https://github.com/fandipres/special-day)
 
-## 📄 License
+## License
 
 This project is licensed under the [MIT License](https://opensource.org/licenses/MIT).
+
+Part of [Presly Studio](https://www.fandipres.my.id).

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'special-day-v2';
+const CACHE_NAME = 'special-day-v3';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
