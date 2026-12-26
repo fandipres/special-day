@@ -63,6 +63,6 @@ Follow these steps to get the project running on your local machine:
 
 ## License
 
-This project is licensed under the [MIT License](https://opensource.org/licenses/MIT).
+This project is licensed under the [MIT License](LICENSE).
 
 Part of [Presly Studio](https://www.fandipres.my.id).
